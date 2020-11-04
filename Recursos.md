@@ -7,6 +7,7 @@ Esta página será utilizada para guardar diferentes recursos que fueron encontr
 
 ### Música
 
+- Sountrack Oficial de Zion Escape (_en proceso de creación_)
 - [Generic RPG Pack](https://bakudas.itch.io/generic-rpg-pack)
 - [Music Loop Bundle](https://tallbeard.itch.io/music-loop-bundle)
 
