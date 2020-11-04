@@ -19,6 +19,49 @@ Para la realización del trabajo, el equipo definió las actividades generales n
 
 En el caso se produzca algún error (_bug_) mientras un integrante desarrolla alguna característica del juego, esta deberá ser reportada a través de un _Issue_ en el repositorio, el cual deberá seguir la plantilla designada. Después de ser reportado, cualquier integrante del equipo podrá observar los errores que se hayan reportado utilizando el [_Issue Tracker_](https://github.com/dalbitresb12/zion-escape/projects/1) definido utilizando GitHub Projects.
 
+## Diagrama de Clases
+
+El diagrama de clases fue diseñado utilizando la herramienta [YUML](https://yuml.me/dalbitresb12/preview/progra-diagrama) _(sujeto a cambios durante la implementación del programa)_:
+
+<details>
+<summary>Click para ver imagen</summary>
+
+![Diagrama](https://yuml.me/dalbitresb12/progra-diagrama.jpg)
+
+</details>
+
+<details>
+<summary>Click para ver código</summary>
+
+```
+[Entity]^-[Player]
+[Entity]^-[NPC]
+[Entity]^-[Obstacle]
+
+[NPC|#name:string]
+[NPC]^-[Corrupt]
+[NPC]^-[Assassin]
+[NPC]^-[Ally]
+
+[Map|-seed:int;-scenes:List\<Scene\>]
+[Map]++1-1..*>[Scene]
+
+[Scene|-background:Image;-obstacles:List\<Obstacle\>;-enemies:List\<NPC\>]
+[Scene]++1-1>[Image]
+[Scene]++1-1>[Obstacle]
+[Scene]++1-1>[NPC]
+
+[Image]^-[Sprite]
+[Entity|#isMovable:bool]
+[Sprite]^-[Entity]
+
+[Game|-player:Player;-allies:List\<Ally\>;-map:Map]
+[Game]++1-1>[Player]
+[Game]++1-2..*>[Ally]
+[Game]++1-1>[Map]
+```
+</details>
+
 ## Recursos
 
 La selección de recursos se realizó durante reuniones grupales en las cuales se encontraron diversos recursos que podrían ser utilizados para el proyecto. Para la presentación del **Hito 1**, se decidió tomar una de las opciones que habíamos encontrado para cada personaje y objeto del mundo, los cuales fueron añadidos al repositorio bajo la carpeta [`/ZionEscape/assets`](https://github.com/dalbitresb12/zion-escape/tree/main/ZionEscape/assets).
