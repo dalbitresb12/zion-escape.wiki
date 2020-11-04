@@ -1,5 +1,3 @@
-# Recursos
-
 Esta página será utilizada para guardar diferentes recursos que fueron encontrados durante la creación del proyecto.
 
 ### Herramientas
