@@ -4,13 +4,24 @@ Esta página será utilizada para guardar diferentes recursos que fueron encontr
 
 ### Herramientas
 
-- [Creador de sprites](https://sanderfrenken.github.io/Universal-LPC-Spritesheet-Character-Generator)
+- [Universal LPC Spritesheet Character Generator](https://sanderfrenken.github.io/Universal-LPC-Spritesheet-Character-Generator)
 - [Pixelorama](https://github.com/Orama-Interactive/Pixelorama)
 
-### Lista de enlaces de sprites
+### Música
 
-- https://www.spriters-resource.com/resources/sheets/24/26778.png?updated=1460955691
-- https://www.spriters-resource.com/resources/sheets/25/26955.png?updated=1460955719
-- https://www.deviantart.com/karmenis/art/Girls-Chanel-suit-multiuses-Sprite-MV-747790065
-- https://pixeljoint.com/files/icons/full/alex.gif
-- https://www.deviantart.com/wanyo/art/Binding-of-Isaac-Rebirth-Tiles-610590075
+- [Generic RPG Pack](https://bakudas.itch.io/generic-rpg-pack)
+- [Music Loop Bundle](https://tallbeard.itch.io/music-loop-bundle)
+
+### Efectos de sonido
+
+- [Super Dialogue Audio Pack](https://bckr.itch.io/sdap)
+
+### Sprites
+
+- [Mythril Age Volume 1](https://mythril-age.itch.io/mythril-age-sprites-volume-1)
+- [Pokemon Sprite 1](https://www.spriters-resource.com/resources/sheets/24/26778.png)
+- [Pokemon Sprite 2](https://www.spriters-resource.com/resources/sheets/25/26955.png)
+
+### Escenas
+ 
+- [Binding of Isaac Rebirth Tiles](https://www.deviantart.com/wanyo/art/Binding-of-Isaac-Rebirth-Tiles-610590075)
