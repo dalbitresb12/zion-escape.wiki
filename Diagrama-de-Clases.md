@@ -11,15 +11,17 @@ El diagrama de clases fue diseñado utilizando la herramienta [YUML](https://yum
 <summary>Click para ver código</summary>
 
 ```
-[Sprite|-img:Bitmap;-col:short;-row:short;-nCols:short;-nRows:short;-drawingArea:Rectangle|+setPosition(point:Point):void;+getPosition():Point;+setCol(index:short):void;+setRow(index:short):void;+draw(world:Graphics):void;-getCropArea():Rectangle]
+[Sprite|-img:Bitmap;-col:short;-row:short;-nCols:short;-nRows:short;-drawingArea:Rectangle|+SetPosition(point:Point):void;+GetPosition():Point;+SetCol(index:short):void;+SetRow(index:short):void;+Draw(world:Graphics):void;-GetCropArea():Rectangle]
 [Sprite]^[Entity]
 
-[Entity|#name:String;#x:int;#y:int;#movable:bool;#health:float;#damagePoints:float|+Entity(name:String,pos:Point,movable:bool,health:float,damagePoints:float);+~Entity();+isMovable():bool;+getHealth():float;+setHealth(health:float):void;+getDamagePoints():float;+collision(object:Entity):bool;+move(dx:short,dy:short):virtual void]
+[Entity|#name:String;#x:int;#y:int;#movable:bool;#health:float;#damagePoints:float|+Entity(name:String,pos:Point,movable:bool,health:float,damagePoints:float);+~Entity();+IsMovable():bool;+GetHealth():float;+SetHealth(health:float):void;+GetDamagePoints():float;+Collision(object:Entity):bool;+Move(dx:short,dy:short):virtual void]
 [Entity]^[Player]
 [Entity]^[NPC]
 [Entity]^[Obstacle]
 
-[BitmapManager|-imgs:Dictionary\<String, Bitmap\>|+BitmapManager();+~BitmapManager();+getImage(path:String);-loadImage():Bitmap]
+[BitmapManager|-images:Dictionary\<String
+Bitmap\>|+BitmapManager();+~BitmapManager();+GetImage(path:String);+HasImage(path:String);-LoadImage():Bitmap]
+
 [NPC]^[Corrupt]
 [NPC]^[Assassin]
 [NPC]^[Ally]
