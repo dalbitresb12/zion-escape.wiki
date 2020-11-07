@@ -34,30 +34,32 @@ El diagrama de clases fue diseñado utilizando la herramienta [YUML](https://yum
 <summary>Click para ver código</summary>
 
 ```
-[Entity]^-[Player]
-[Entity]^-[NPC]
-[Entity]^-[Obstacle]
+[Sprite|-img:Bitmap;-col:short;-row:short;-nCols:short;-nRows:short;-drawingArea:Rectangle|+SetPosition(point:Point):void;+GetPosition():Point;+SetCol(index:short):void;+SetRow(index:short):void;+Draw(world:Graphics):void;-GetCropArea():Rectangle]
+[Sprite]^[Entity]
 
-[NPC|#name:string]
-[NPC]^-[Corrupt]
-[NPC]^-[Assassin]
-[NPC]^-[Ally]
+[Entity|#name:String;#x:int;#y:int;#movable:bool;#health:float;#damagePoints:float|+Entity(name:String,pos:Point,movable:bool,health:float,damagePoints:float);+~Entity();+IsMovable():bool;+GetHealth():float;+SetHealth(health:float):void;+GetDamagePoints():float;+Collision(object:Entity):bool;+Move(dx:short,dy:short):virtual void]
+[Entity]^[Player]
+[Entity]^[NPC]
+[Entity]^[Obstacle]
+
+[BitmapManager|-images:Dictionary\<String
+Bitmap\>|+BitmapManager();+~BitmapManager();+GetImage(path:String);+HasImage(path:String);-LoadImage():Bitmap]
+
+[NPC]^[Corrupt]
+[NPC]^[Assassin]
+[NPC]^[Ally]
 
 [Map|-seed:int;-scenes:List\<Scene\>]
 [Map]++1-1..*>[Scene]
 
-[Scene|-background:Image;-obstacles:List\<Obstacle\>;-enemies:List\<NPC\>]
-[Scene]++1-1>[Image]
-[Scene]++1-1>[Obstacle]
-[Scene]++1-1>[NPC]
+[Scene|-background:Bitmap;-obstacles:List\<Obstacle\>;-enemies:List\<NPC\>]
+[Scene]++1-1..*>[Obstacle]
+[Scene]++1-1..*>[NPC]
 
-[Image]^-[Sprite]
-[Entity|#isMovable:bool]
-[Sprite]^-[Entity]
-
-[Game|-player:Player;-allies:List\<Ally\>;-map:Map]
+[Game|-manager:BitmapManager;-player:Player;-allies:List\<Ally\>;-map:Map]
+[Game]++1-1>[BitmapManager]
 [Game]++1-1>[Player]
-[Game]++1-2..*>[Ally]
+[Game]++1-1..*>[Ally]
 [Game]++1-1>[Map]
 ```
 </details>
