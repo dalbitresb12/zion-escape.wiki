@@ -19,8 +19,7 @@ El diagrama de clases fue diseñado utilizando la herramienta [YUML](https://yum
 [Entity]^[NPC]
 [Entity]^[Obstacle]
 
-[BitmapManager|-images:Dictionary\<String
-Bitmap\>|+BitmapManager();+~BitmapManager();+GetImage(path:String);+HasImage(path:String);-LoadImage():Bitmap]
+[BitmapManager|-images:Dictionary\<String, Bitmap\>|+BitmapManager();+~BitmapManager();+HasImage(path:String):bool;+HasImage(bmp:Bitmap):bool;+PreloadImage(path:String):void;+ReleaseImage(path:String):void;+GetImage(path:String):Bitmap;+GetImage(uri:Uri):Bitmap;-LoadImage():Bitmap]
 
 [NPC]^[Corrupt]
 [NPC]^[Assassin]
