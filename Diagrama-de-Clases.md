@@ -14,7 +14,7 @@ El diagrama de clases fue diseñado utilizando la herramienta [YUML](https://yum
 [Sprite|-img:Bitmap;-col:short;-row:short;-nCols:short;-nRows:short;-animatable:bool;#drawingArea:Rectangle|+Sprite(nCols:short,nRows:short;animatable:bool);+SetPosition(point:Point):void;+GetPosition():Point;+GetAnimatable(): bool;+SetCol(index:short):void;+SetRow(index:short):void;+Draw(world:Graphics):void;-GetCropArea():Rectangle]
 [Sprite]^[Entity]
 
-[Entity|#name:String;#movable:bool;#health:float;#damagePoints:float|+Entity(name:String,pos:Point,movable:bool,health:float,damagePoints:float,nCols:short,nRows:short;animatable:bool);+~Entity();+IsMovable():bool;+GetHealth():float;+SetHealth(health:float):void;+GetDamagePoints():float;+Collision(object:Entity):bool;+Move(dx:short,dy:short):virtual void]
+[Entity|#name:String;#movable:bool;#health:float;#damagePoints:float|+Entity(nCols:short,nRows:short;animatable:bool,name:String,pos:Point,movable:bool,health:float,damagePoints:float);+~Entity();+IsMovable():bool;+GetHealth():float;+SetHealth(health:float):void;+GetDamagePoints():float;+Collision(object:Entity):bool;+Move(dx:short,dy:short):virtual void]
 [Entity]^[Player]
 [Entity]^[NPC]
 [Entity]^[Obstacle]
