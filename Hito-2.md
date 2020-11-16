@@ -14,7 +14,7 @@ La presente página describe los requisitos necesarios para el satisfactorio cum
 Hemos implementado la lógica correspondiente para movilizar por la pantalla al personaje principal según las teclas presionadas <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>. Además, el movimiento de los NPC (_Non-playable character_), quienes automáticamente siguen bien al jugador o a otro _NPC_. Para ello, utilizamos lógicas del algoritmo A* (_pathfinding_). Este fue desarrollado primero en una versión de prueba utilizando como lenguaje C#. El repositorio de demostración se puede encontrar [aquí](https://github.com/dalbitresb12/pathfinder-cs/).
 
 <details>
-<summary>Click para ver la imagen</summary>
+<summary>Click para ver GIFs</summary>
 
 ### Demo del _Pathfinder_
 
