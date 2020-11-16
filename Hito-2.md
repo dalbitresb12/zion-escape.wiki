@@ -9,6 +9,12 @@ La presente página describe los requisitos necesarios para el satisfactorio cum
 - Yamile del Rocio Izaguirre Braul - (U202016866 - [GitHub](https://github.com/IzaYam))
 - Franco Galindo Alvarez - (U202010807 - [GitHub](https://github.com/FrowsyFrog))
 
+## Compilación y ejecución del proyecto
+
+Para una compilación exitosa, se requiere de preferencia **Visual Studio 2019**. Asimismo, debe estar instalado el paquete de .NET Framework v4.8, ya que el proyecto necesita de las librerías en aquella versión de .NET Framework.
+
+Asimismo, se brinda también en _GitHub Releases_ ejecutables precompilados para ambas arquitecturas (32bits y 64bits). _Ver más en [GitHub Releases](https://github.com/dalbitresb12/zion-escape/releases/tag/v1.0.0)._
+
 ## Movimiento de los personajes
 
 Hemos implementado la lógica correspondiente para movilizar por la pantalla al personaje principal según las teclas presionadas <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>. Además, el movimiento de los NPC (_Non-playable character_), quienes automáticamente siguen bien al jugador o a otro _NPC_. Para ello, utilizamos lógicas del algoritmo A* (_pathfinding_). Este fue desarrollado primero en una versión de prueba utilizando como lenguaje C#. El repositorio de demostración se puede encontrar [aquí](https://github.com/dalbitresb12/pathfinder-cs/).
