@@ -30,6 +30,8 @@ Hemos implementado la lógica correspondiente para movilizar por la pantalla al 
 
 El trabajo de la generación de mapas consiste en una generación basada en mazmorras o _dungeons_. El trabajo ha sido realizado en conjunto durante la semana, solo falta acoplar esta lógica al sistema de movimientos. El trabajo pendiente se puede observar en el _Pull Request_ [#7](https://github.com/dalbitresb12/zion-escape/pull/7).
 
+A continuación, se muestra varios _renders_ de mapas generados en diferentes momentos.
+
 <details>
 <summary>Click para ver la imagen</summary>
 
