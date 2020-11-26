@@ -19,6 +19,8 @@ En [YouTube](https://www.youtube.com/watch?v=5X4FqhnmR78).
 
 Para una compilación exitosa, se requiere de preferencia **Visual Studio 2019**. Asimismo, debe estar instalado el paquete de .NET Framework v4.8, ya que el proyecto necesita de las librerías en aquella versión de .NET Framework.
 
+_Para explorar el repositorio en el momento de envío del trabajo, click [aquí](https://github.com/dalbitresb12/zion-escape/tree/v2.0.0)._
+
 ## Diagrama de Clases
 
 El diagrama de clases fue diseñado utilizando la herramienta [YUML](https://yuml.me/dalbitresb12/preview/progra-diagrama) _(sujeto a cambios durante la implementación del programa)_:
